@@ -1,0 +1,17 @@
+{
+  "schema": 2,
+  "payload_id": "launcher",
+  "serial": 2000029,
+  "signed_at": 1789150925,
+  "version": "1.7.1",
+  "notes": "#### Fixed\n\n- **Resuming an interrupted game download no longer looks like it restarted.** The progress line and the resume dialog now count the gigabytes already on disk instead of reporting nothing until whole packages finish.\n- **Starting the launcher while it is already open no longer opens a second copy** — the window you already have comes to the front instead.\n\n#### Changed\n\n- **The download screen shows its transfer speed** in place of the file counter, which could sit at zero for minutes while gigabytes were arriving.\n- **`+dota_keybindings_cloud_disable 1` is no longer passed at launch.** The mod now keeps your hotkeys in the game folder by itself, on every Steam account — switching accounts no longer loads that account's cloud binds over yours.",
+  "files": [
+    {
+      "name": "phoenix-launcher.exe",
+      "dest": "phoenix-launcher.exe",
+      "sha256": "8b35851784758769c75dbc2ba893490782f6e4916a3aaf3e302021379cf02903",
+      "size": 10451968
+    }
+  ],
+  "remove": []
+}
