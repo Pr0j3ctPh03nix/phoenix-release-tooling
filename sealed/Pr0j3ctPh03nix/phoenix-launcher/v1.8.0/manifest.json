@@ -1,0 +1,17 @@
+{
+  "schema": 2,
+  "payload_id": "launcher",
+  "serial": 2000030,
+  "signed_at": 1796057709,
+  "version": "1.8.0",
+  "notes": "#### Added\n\n- **You can move the game to another folder or drive from Settings → Game files.** On the same drive the move is instant; on another drive the game is copied and checked, then the old folder is removed. Stopping partway leaves the original untouched.\n\n#### Fixed\n\n- **Fixed critical bugs in file preservation, repairs, and downloads.** Original game files are safely kept even if a first install is interrupted or you edited mod files, resuming a base-game download accurately counts already-downloaded data and retries mid-transfer drops, and mixed game + Phoenix repairs, offline uninstalls, and overlapping dialogs now complete reliably.\n\n#### Changed\n\n- **Significantly improved performance and responsiveness across the launcher.** Startup, file verification, automatic folder search, large file lists, and cross-drive moves are much faster, and the launcher no longer keeps the GPU awake in the background while you play.\n- **Game folders whose path has non-English letters can no longer be chosen.** Dota 2 6.88 can't run from them, so the launcher now says so when you pick one, in the automatic search results, and when choosing where to download.\n- **If the game folder was moved or deleted, the launcher asks where it is now** instead of offering to download the game again. A game sitting next to the launcher is picked up on its own.",
+  "files": [
+    {
+      "name": "phoenix-launcher.exe",
+      "dest": "phoenix-launcher.exe",
+      "sha256": "2f4e0a2a2bf27478925c68f5713b1622a2c3d93649852d13b37a01f19eb38863",
+      "size": 10700288
+    }
+  ],
+  "remove": []
+}
