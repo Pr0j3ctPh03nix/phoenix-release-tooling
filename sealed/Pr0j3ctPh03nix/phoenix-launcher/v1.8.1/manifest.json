@@ -1,0 +1,17 @@
+{
+  "schema": 2,
+  "payload_id": "launcher",
+  "serial": 2000031,
+  "signed_at": 1796247070,
+  "version": "1.8.1",
+  "notes": "#### Fixed\n\n- **Extra files left behind after a mod release removes them can now be deleted properly.** Previously, deleting them could report 0 items deleted while hiding them from the list until the screen was reopened, and extra folders containing read-only files could fail to delete.\n- **Files removed by a newer mod release no longer linger under \"Your files\" on the main screen** when they had been kept earlier — they now show consistently as extra files.\n- **Updating through the file review menu now finishes as a full release update**, updating the recorded mod version and cleaning up retired file entries.",
+  "files": [
+    {
+      "name": "phoenix-launcher.exe",
+      "dest": "phoenix-launcher.exe",
+      "sha256": "c545ef69c2cb0862a7b52033946184198ceac0ac1f76afb8abc1d1aed58500f4",
+      "size": 10705408
+    }
+  ],
+  "remove": []
+}
