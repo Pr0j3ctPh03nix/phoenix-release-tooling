@@ -1,0 +1,17 @@
+{
+  "schema": 2,
+  "payload_id": "launcher",
+  "serial": 2000032,
+  "signed_at": 1796334182,
+  "version": "1.8.2",
+  "notes": "#### Fixed\n\n- **Opening the launcher directly from a browser's downloads bar (such as Firefox) now tells you to reopen it from File Explorer instead of crashing Dota 2 with \"Entry Point Not Found\".** Browsers pass a Windows restriction that blocks the game from loading its own DLLs, and Windows compatibility flags on the launcher are also no longer passed down to `dota2.exe`.",
+  "files": [
+    {
+      "name": "phoenix-launcher.exe",
+      "dest": "phoenix-launcher.exe",
+      "sha256": "d7c23d7406b6e87d6fae4caa0cc6c21fc9777aeecbd4dc3b2cf5b8fa639b1fc7",
+      "size": 10718208
+    }
+  ],
+  "remove": []
+}
